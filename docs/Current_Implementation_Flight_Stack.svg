@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="384px" version="1.1" viewBox="0 0 1090 384" width="1090px">
+  <defs/>
+  <rect fill="#FFFFFF" height="100%" width="100%" x="0" y="0"/>
+  <g id="layer-frames" transform="translate(0.5,0.5)"/>
+  <g id="layer-connectors" transform="translate(0.5,0.5)">
+    <g id="connector-setpoint_to_position">
+      <path d="M 128 26 L 137 26 L 137 145.63" fill="none" stroke="#000000" stroke-miterlimit="10"/>
+      <path d="M 137 150.88 L 133.5 143.88 L 137 145.63 L 140.5 143.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10"/>
+    </g>
+    <g id="connector-setpoint_to_attitude">
+      <path d="M 128 26 L 269.5 26 L 269.5 61.63" fill="none" stroke="#000000" stroke-miterlimit="10"/>
+      <path d="M 269.5 66.88 L 266 59.88 L 269.5 61.63 L 273 59.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10"/>
+    </g>
+    <g id="connector-position_to_altitude_velocity">
+      <path d="M 182 178.5 L 202 178.5 L 202 247.5 L 307.63 247.5" fill="none" stroke="#000000" stroke-miterlimit="10"/>
+      <path d="M 312.88 247.5 L 305.88 251 L 307.63 247.5 L 305.88 244 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10"/>
+    </g>
+    <g id="connector-attitude_to_body_rate">
+      <path d="M 307 98 L 405.63 98" fill="none" stroke="#000000" stroke-miterlimit="10"/>
+      <path d="M 410.88 98 L 403.88 101.5 L 405.63 98 L 403.88 94.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10"/>
+    </g>
+    <g id="connector-body_rate_to_control_vector">
+      <path d="M 487 98 L 538.5 98 L 538.5 149.63" fill="none" stroke="#000000" stroke-miterlimit="10"/>
+      <path d="M 538.5 154.88 L 535 147.88 L 538.5 149.63 L 542 147.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10"/>
+    </g>
+    <g id="connector-altitude_to_control_vector">
+      <path d="M 423 247.5 L 538.5 247.5 L 538.5 202.37" fill="none" stroke="#000000" stroke-miterlimit="10"/>
+      <path d="M 538.5 197.12 L 542 204.12 L 538.5 202.37 L 535 204.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10"/>
+    </g>
+    <g id="connector-control_vector_to_allocation">
+      <path d="M 569 176 L 673.63 176" fill="none" stroke="#000000" stroke-miterlimit="10"/>
+      <path d="M 678.88 176 L 671.88 179.5 L 673.63 176 L 671.88 172.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10"/>
+    </g>
+    <g id="connector-allocation_to_actuator">
+      <path d="M 754 176 L 855.63 176" fill="none" stroke="#000000" stroke-miterlimit="10"/>
+      <path d="M 860.88 176 L 853.88 179.5 L 855.63 176 L 853.88 172.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10"/>
+    </g>
+    <g id="connector-actuator_to_quadrotor">
+      <path d="M 932 176 L 997.63 176" fill="none" stroke="#000000" stroke-miterlimit="10"/>
+      <path d="M 1002.88 176 L 995.88 179.5 L 997.63 176 L 995.88 172.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10"/>
+    </g>
+    <g id="connector-quadrotor_to_sensor">
+      <path d="M 1045 186.5 L 1045 345.5 L 963.37 345.5" fill="none" stroke="#000000" stroke-miterlimit="10"/>
+      <path d="M 958.12 345.5 L 965.12 342 L 963.37 345.5 L 965.12 349 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10"/>
+    </g>
+    <g id="connector-sensor_to_state_estimator">
+      <path d="M 850 345.5 L 688.37 345.5" fill="none" stroke="#000000" stroke-miterlimit="10"/>
+      <path d="M 683.12 345.5 L 690.12 342 L 688.37 345.5 L 690.12 349 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10"/>
+    </g>
+    <g id="connector-estimate_to_position">
+      <path d="M 570 345.5 L 137 345.5 L 137 211.37" fill="none" stroke="#000000" stroke-miterlimit="10"/>
+      <path d="M 137 206.12 L 140.5 213.12 L 137 211.37 L 133.5 213.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10"/>
+    </g>
+    <g id="connector-estimate_to_attitude">
+      <path d="M 570 345.5 L 269.5 345.5 L 269.5 134.37" fill="none" stroke="#000000" stroke-miterlimit="10"/>
+      <path d="M 269.5 129.12 L 273 136.12 L 269.5 134.37 L 266 136.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10"/>
+    </g>
+    <g id="connector-estimate_to_altitude_velocity">
+      <path d="M 570 345.5 L 368.5 345.5 L 368.5 277.37" fill="none" stroke="#000000" stroke-miterlimit="10"/>
+      <path d="M 368.5 272.12 L 372 279.12 L 368.5 277.37 L 365 279.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10"/>
+    </g>
+    <g id="connector-estimate_to_body_rate">
+      <path d="M 570 345.5 L 449.5 345.5 L 449.5 134.37" fill="none" stroke="#000000" stroke-miterlimit="10"/>
+      <path d="M 449.5 129.12 L 453 136.12 L 449.5 134.37 L 446 136.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10"/>
+    </g>
+  </g>
+  <g id="layer-blocks" transform="translate(0.5,0.5)">
+    <g id="block-setpoint_generator">
+      <rect fill="none" height="44" rx="6.6" ry="6.6" stroke="#000000" width="124" x="4" y="4"/>
+    </g>
+    <g id="block-position_controller">
+      <rect fill="none" height="53" rx="7.95" ry="7.95" stroke="#000000" width="90" x="92" y="152"/>
+    </g>
+    <g id="block-attitude_angle_controller">
+      <rect fill="none" height="60" rx="9" ry="9" stroke="#000000" width="75" x="232" y="68"/>
+    </g>
+    <g id="block-body_rate_controller">
+      <rect fill="none" height="60" rx="9" ry="9" stroke="#000000" width="75" x="412" y="68"/>
+    </g>
+    <g id="block-altitude_velocity_controller">
+      <rect fill="none" height="47" rx="7.05" ry="7.05" stroke="#000000" width="109" x="314" y="224"/>
+    </g>
+    <g id="block-control_vector">
+      <rect fill="none" height="40" rx="6" ry="6" stroke="#000000" width="61" x="508" y="156"/>
+    </g>
+    <g id="block-control_allocation">
+      <rect fill="none" height="48" rx="7.2" ry="7.2" stroke="#000000" width="74" x="680" y="152"/>
+    </g>
+    <g id="block-actuator_node">
+      <rect fill="none" height="42" rx="6.3" ry="6.3" stroke="#000000" width="70" x="862" y="155"/>
+    </g>
+    <g id="block-quadrotor">
+      <rect fill="none" height="21" rx="3.15" ry="3.15" stroke="#000000" width="82" x="1004" y="165.5"/>
+    </g>
+    <g id="block-sensor_interface">
+      <rect fill="none" height="43" rx="6.45" ry="6.45" stroke="#000000" width="107" x="850" y="324"/>
+    </g>
+    <g id="block-state_estimator">
+      <rect fill="none" height="57" rx="8.55" ry="8.55" stroke="#000000" width="112" x="570" y="317"/>
+    </g>
+  </g>
+  <g id="layer-text">
+    <text fill="#000000" font-family="Helvetica" font-size="11px" id="label-setpoint_to_position" text-anchor="middle" x="137" y="98">
+      <tspan x="137" y="98">/drone_setpoint:</tspan>
+      <tspan x="137" y="111">x, y, z</tspan>
+    </text>
+    <text fill="#000000" font-family="Helvetica" font-size="11px" id="label-setpoint_to_attitude" text-anchor="middle" x="236" y="22">
+      <tspan x="236" y="22">/drone_setpoint:</tspan>
+      <tspan x="236" y="35">roll, pitch, yaw</tspan>
+    </text>
+    <text fill="#000000" font-family="Helvetica" font-size="11px" id="label-position_to_altitude_velocity" text-anchor="middle" x="202" y="268">
+      <tspan x="202" y="268">/desired_velocity:</tspan>
+      <tspan x="202" y="281">vel_z</tspan>
+    </text>
+    <text fill="#000000" font-family="Helvetica" font-size="11px" id="label-attitude_to_body_rate" text-anchor="middle" x="359.5" y="92">/desired_rates</text>
+    <text fill="#000000" font-family="Helvetica" font-size="11px" id="label-body_rate_to_control_vector" text-anchor="middle" x="546" y="118">/control_rates</text>
+    <text fill="#000000" font-family="Helvetica" font-size="11px" id="label-altitude_to_control_vector" text-anchor="middle" x="546" y="232">/control_collective</text>
+    <text fill="#000000" font-family="Helvetica" font-size="11px" id="label-control_vector_to_allocation" text-anchor="middle" x="624.5" y="146">/control_output</text>
+    <text fill="#000000" font-family="Helvetica" font-size="11px" id="label-allocation_to_actuator" text-anchor="middle" x="808" y="146">/motor_commands</text>
+    <text fill="#000000" font-family="Helvetica" font-size="11px" id="label-actuator_to_quadrotor" text-anchor="middle" x="968" y="146">/pwm_output</text>
+    <text fill="#000000" font-family="Helvetica" font-size="11px" id="label-quadrotor_to_sensor" text-anchor="middle" x="1036" y="265">
+      <tspan x="1036" y="265">gz-transport</tspan>
+      <tspan x="1036" y="278">sensor topics</tspan>
+    </text>
+    <text fill="#000000" font-family="Helvetica" font-size="11px" id="label-sensor_to_state_estimator" text-anchor="middle" x="766" y="330">
+      <tspan x="766" y="330">/drone_imu,</tspan>
+      <tspan x="766" y="343">/drone_gps,</tspan>
+      <tspan x="766" y="356">/drone_barometer,</tspan>
+      <tspan x="766" y="369">/drone_magnetometer</tspan>
+    </text>
+    <text fill="#000000" font-family="Helvetica" font-size="11px" id="label-estimate_to_position" text-anchor="middle" x="137" y="306">/drone_pose</text>
+    <text fill="#000000" font-family="Helvetica" font-size="11px" id="label-estimate_to_attitude" text-anchor="middle" x="269.5" y="182">/drone_pose</text>
+    <text fill="#000000" font-family="Helvetica" font-size="11px" id="label-estimate_to_altitude_velocity" text-anchor="middle" x="368.5" y="304">
+      <tspan x="368.5" y="304">/drone_state:</tspan>
+      <tspan x="368.5" y="317">linear_vel.z</tspan>
+    </text>
+    <text fill="#000000" font-family="Helvetica" font-size="11px" id="label-estimate_to_body_rate" text-anchor="middle" x="449.5" y="174">
+      <tspan x="449.5" y="174">/drone_state:</tspan>
+      <tspan x="449.5" y="187">angular_vel</tspan>
+    </text>
+    <text fill="#000000" font-family="Helvetica" font-size="12px" font-weight="bold" id="block-label-setpoint_generator" text-anchor="middle" x="66" y="30">Setpoint Generator</text>
+    <text fill="#000000" font-family="Helvetica" font-size="12px" font-weight="bold" id="block-label-position_controller" text-anchor="middle" x="137" y="175">
+      <tspan x="137" y="175">Position</tspan>
+      <tspan x="137" y="189">Controller</tspan>
+    </text>
+    <text fill="#000000" font-family="Helvetica" font-size="12px" font-weight="bold" id="block-label-attitude_angle_controller" text-anchor="middle" x="270" y="88">
+      <tspan x="270" y="88">Attitude</tspan>
+      <tspan x="270" y="102">Angle</tspan>
+      <tspan x="270" y="116">Controller</tspan>
+    </text>
+    <text fill="#000000" font-family="Helvetica" font-size="12px" font-weight="bold" id="block-label-body_rate_controller" text-anchor="middle" x="450" y="95">
+      <tspan x="450" y="95">Body Rate</tspan>
+      <tspan x="450" y="109">Controller</tspan>
+    </text>
+    <text fill="#000000" font-family="Helvetica" font-size="12px" font-weight="bold" id="block-label-altitude_velocity_controller" text-anchor="middle" x="369" y="244">
+      <tspan x="369" y="244">Altitude Velocity</tspan>
+      <tspan x="369" y="258">Controller</tspan>
+    </text>
+    <text fill="#000000" font-family="Helvetica" font-size="12px" font-weight="bold" id="block-label-control_vector" text-anchor="middle" x="539" y="173">
+      <tspan x="539" y="173">Control</tspan>
+      <tspan x="539" y="187">Vector</tspan>
+    </text>
+    <text fill="#000000" font-family="Helvetica" font-size="12px" font-weight="bold" id="block-label-control_allocation" text-anchor="middle" x="717" y="173">
+      <tspan x="717" y="173">Control</tspan>
+      <tspan x="717" y="187">Allocation</tspan>
+    </text>
+    <text fill="#000000" font-family="Helvetica" font-size="12px" font-weight="bold" id="block-label-actuator_node" text-anchor="middle" x="897" y="173">
+      <tspan x="897" y="173">Actuator</tspan>
+      <tspan x="897" y="187">node</tspan>
+    </text>
+    <text fill="#000000" font-family="Helvetica" font-size="12px" font-weight="bold" id="block-label-quadrotor" text-anchor="middle" x="1045" y="180">Quadrotor</text>
+    <text fill="#000000" font-family="Helvetica" font-size="12px" font-weight="bold" id="block-label-sensor_interface" text-anchor="middle" x="904" y="349">Sensor Interface</text>
+    <text fill="#000000" font-family="Helvetica" font-size="12px" font-weight="bold" id="block-label-state_estimator" text-anchor="middle" x="626" y="349">State Estimator</text>
+  </g>
+</svg>
