@@ -6,10 +6,21 @@ from launch_ros.actions import Node
 
 def generate_launch_description():
     # Get the drone project directory
-    drone_project = Path(os.environ["DRONE_PROJECT"])
+    drone_project = os.environ.get("DRONE_PROJECT")
+
+    if not drone_project:
+        raise RuntimeError(
+            "DRONE_PROJECT is not set. "
+            "Please export the project root directory first."
+        )
 
     # Common configuration file
-    param_file = Path.joinpath(drone_project, 'config', 'drone_params.yaml')
+    param_file = Path(drone_project) / 'config' / 'drone_params.yaml'
+
+    if not param_file.is_file():
+        raise FileNotFoundError(
+            f"Parameter file not found: {param_file}"
+        )
     
     return LaunchDescription([
         Node(
